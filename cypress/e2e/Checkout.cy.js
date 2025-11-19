@@ -1,4 +1,5 @@
-describe('checkout', () => {  beforeEach('acessar a pagina de login', () => {
+describe('checkout', () => {  
+    beforeEach('acessar a pagina de login', () => {
 
      cy.visit('/')
      cy.login()

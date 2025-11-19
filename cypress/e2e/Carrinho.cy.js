@@ -1,4 +1,5 @@
- describe('Entrar e validar a paagina do carrinho', () => {  beforeEach('acessar a pagina de login', () => {
+ describe('Entrar e validar a paagina do carrinho', () => { 
+     beforeEach('acessar a pagina de login', () => {
 
      cy.visit('/')
      cy.login()
